@@ -4,7 +4,7 @@
 
 **Amaç:** Sitenin kullanıcı kaydı, giriş, ürün arama, sepet ve ödeme akışlarının beklendiği gibi çalıştığını doğrulamak.
 
-## Kapsam
+**Kapsam:**
 
 **Kapsam İçi:** 
 - Kullanıcı kaydı ve girişi, 
@@ -32,11 +32,11 @@
 | Cihaz ve Ekran Çözünürlüğü | Lenovo LOQ 1920x1080 |
 | Tarayıcı ve Sürümü | Chrome 158.0.8127.108, FireFox 161.0.1 |
 
-## Test Verisi:
+**Test Verisi:**
 - Kayıt için bu teste özel, kurgusal bir e-posta adresi kullanılır.
 - Ödeme testlerinde gerçek kart bilgisi kullanılmaz sahte veri girilir.
 
-  ## Hata Önem Dereceleri: ##
+**Hata Önem Dereceleri:**
   
   | Derece | Anlamı |
   | ------ | ------- |
