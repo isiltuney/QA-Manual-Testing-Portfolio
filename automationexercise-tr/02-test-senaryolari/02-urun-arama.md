@@ -6,7 +6,7 @@
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış.                 |
-|      **Adımlar**           |  1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Products"a tıklatın.<br>3. Arama tutucusuna sitede olan bir ürün adı yazın.<br>4. Arama butonuna tıklatın.  |
+|      **Adımlar**           |  1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Products"a tıklayın.<br>3. Arama tutucusuna sitede olan bir ürün adı yazın.<br>4. Arama butonuna tıklayın.  |
 |      **Test Verisi**       | Arama Kelimesi: Premium Polo T-Shirts           |
 |      **Beklenen Sonuç**    | Sadece aramayla eşleşen ürünler görünür, ilgisiz ürünler görünmez. |
 |      **Gerçekleşen Sonuç** |                            |
@@ -30,7 +30,7 @@
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>"KAYIT-001'de oluşturulan hesap mevcut, kullanıcı giriş yapmamış. |
-|      **Adımlar**           | 1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Signup/Login" a tıklatın.<br>3. "Login to your account" formunu sisteme kayıtlı kullanıcı bilgilerinizle doldurun.<br>4. "Login" butonuna tıklatın.<br>5. Açılan ana sayfanızda üst menüden "Products"a tıklatın.<br>6. Arama tutucusuna sitede olan bir ürün adı yazın.<br>7. Arama butonuna tıklayın.|
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Signup/Login" a tıklayın.<br>3. "Login to your account" formunu sisteme kayıtlı kullanıcı bilgilerinizle doldurun.<br>4. "Login" butonuna tıklayın.<br>5. Açılan ana sayfanızda üst menüden "Products"a tıklayın.<br>6. Arama tutucusuna sitede olan bir ürün adı yazın.<br>7. Arama butonuna tıklayın.|
 |      **Test Verisi**       | Kullanıcı e-postası: randomuser@111.com<br>Kullanıcı şifresi: [KAYIT-001'de belirlenen test şifresi]<br>Arama kelimesi: Lace Top For Women |
 |      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Lace Top For Women" ürünü listelenir.|
 |      **Gerçekleşen Sonuç** |  |
@@ -42,7 +42,7 @@
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış. |
-|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfada üst menüden "Products"a tıklatın.<br>3. Arama tutucusunu boş bırakarak arama butonuna tıklatın.  |
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfada üst menüden "Products"a tıklayın.<br>3. Arama tutucusunu boş bırakarak arama butonuna tıklayın.  |
 |      **Test Verisi**       | - |
 |      **Beklenen Sonuç**    | Sayfa hata vermez, ürün listesi görünür(tüm ürünler ya da listenin önceki hali).|
 |      **Gerçekleşen Sonuç** |   |
@@ -54,7 +54,7 @@
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış.|
-|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfadaki üst menüden "Products"a tıklatın.<br>3. Arama tutucusuna "Frozen Tops For Kids" ürününü tamamen büyük harfle yazın.<br>4. Arama butonuna tıklatın.|
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfadaki üst menüden "Products"a tıklayın.<br>3. Arama tutucusuna "Frozen Tops For Kids" ürününü tamamen büyük harfle yazın.<br>4. Arama butonuna tıklayın.|
 |      **Test Verisi**       | Aratılacak Kelime: FROZEN TOPS FOR KIDS
 |      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Frozen Tops For Kids" ürünü listelenir.|
 |      **Gerçekleşen Sonuç** |  |
