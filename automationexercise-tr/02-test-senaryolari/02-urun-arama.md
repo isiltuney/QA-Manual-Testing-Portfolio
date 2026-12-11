@@ -7,58 +7,58 @@
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış.                 |
 |      **Adımlar**           |  1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Products"a tıklatın.<br>3. Arama tutucusuna sitede olan bir ürün adı yazın.<br>4. Arama butonuna tıklatın.  |
-|      **Test Verisi**       | Arama Kelimesi: Blue Top            |
-|      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Blue Top" ürünü listelenir. |
+|      **Test Verisi**       | Arama Kelimesi: Premium Polo T-Shirts           |
+|      **Beklenen Sonuç**    | Sadece aramayla eşleşen ürünler görünür, ilgisiz ürünler görünmez. |
 |      **Gerçekleşen Sonuç** |                            |
 |      **Durum**             |                            |
 
 
 ## ARAMA-002: Sitede olmayan bir ürün/kelimeyi aratma
 
-|         Alan               |                     Değer                           |
+|         Alan               |                     Değer                                       |
 |----------------------------|-----------------------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış.                 |
 |      **Adımlar**           | 1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Products"a tıklatın.<br>3. Arama tutucusuna sitede olmayan bir ürün adı yazın.<br>4. Arama  butonuna tıklayın. |
-|      **Test Verisi**       | Arama Kelimesi: random(sitede olmamasına dikkat edin)
-|      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Aradığınız ürün bulunamadı" yazısı görülmelidir. |
-|      **Gerçekleşen Sonuç** |
-|      **Durum**             |
+|      **Test Verisi**       | Arama Kelimesi: dddxyz128 |
+|      **Beklenen Sonuç**    | Sonuç listesinde hiçbir ürün gösterilmez, sayfa hata vermez. |
+|      **Gerçekleşen Sonuç** |   |
+|      **Durum**             |   |
 
 
 ## ARAMA-003: Giriş yapılmış kullanıcıyla aratma
 
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
-|      **Ön Koşul**          | Site erişilebilir olmalı.<br>Kullanıcı hesabının ana sayfasında olmalı. |
-|      **Adımlar**           | 1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Signin/Signup" a tıklatın.<br>3. Geçerli kullanıcı adınızı ve şifrenizi girin.<br>4. "Signup" butonuna tıklatın.<br>4.Açılan ana sayfanızda üst menüden "Products"a tıklatın.<br>5. Arama tutucusuna sitede olan bir ürün adı yazın.<br>6. Arama butonuna tıklayın.|
-|      **Test Verisi**       | Arama kelimesi: |
-|      **Beklenen Sonuç**    | Arama sonuçları sayfasında "" ürünü listelenir.|
-|      **Gerçekleşen Sonuç** |
-|      **Durum**             |
+|      **Ön Koşul**          | Site erişilebilir.<br>"KAYIT-001'de oluşturulan hesap mevcut, kullanıcı giriş yapmamış. |
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Signup/Login" a tıklatın.<br>3. "Login to your account" formunu sisteme kayıtlı kullanıcı bilgilerinizle doldurun.<br>4. "Login" butonuna tıklatın.<br>5. Açılan ana sayfanızda üst menüden "Products"a tıklatın.<br>6. Arama tutucusuna sitede olan bir ürün adı yazın.<br>7. Arama butonuna tıklayın.|
+|      **Test Verisi**       | Kullanıcı e-postası: randomuser@111.com<br>Kullanıcı şifresi: [KAYIT-001'de belirlenen test şifresi]<br>Arama kelimesi: Lace Top For Women |
+|      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Lace Top For Women" ürünü listelenir.|
+|      **Gerçekleşen Sonuç** |  |
+|      **Durum**             |  |
 
 
 ## ARAMA-004: Arama tutucuyu boş bırakarak aratma
 
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
-|      **Ön Koşul**          |
-|      **Adımlar**           |
-|      **Test Verisi**       |
-|      **Beklenen Sonuç**    |
-|      **Gerçekleşen Sonuç** |
-|      **Durum**             |
+|      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış. |
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfada üst menüden "Products"a tıklatın.<br>3. Arama tutucusunu boş bırakarak arama butonuna tıklatın.  |
+|      **Test Verisi**       | - |
+|      **Beklenen Sonuç**    | Sayfa hata vermez, ürün listesi görünür(tüm ürünler ya da listenin önceki hali).|
+|      **Gerçekleşen Sonuç** |   |
+|      **Durum**             |   |
 
 
 ## ARAMA-005: Küçük/Büyük harf ile aratmanın aynı sonucu verdiğini doğrulama
 
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
-|      **Ön Koşul**          |
-|      **Adımlar**           |
-|      **Test Verisi**       |
-|      **Beklenen Sonuç**    |
-|      **Gerçekleşen Sonuç** |
-|      **Durum**             |
+|      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış.|
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfadaki üst menüden "Products"a tıklatın.<br>3. Arama tutucusuna "Frozen Tops For Kids" ürününü tamamen büyük harfle yazın.<br>4. Arama butonuna tıklatın.|
+|      **Test Verisi**       | Aratılacak Kelime: FROZEN TOPS FOR KIDS
+|      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Frozen Tops For Kids" ürünü listelenir.|
+|      **Gerçekleşen Sonuç** |  |
+|      **Durum**             |  |
 
 
 
