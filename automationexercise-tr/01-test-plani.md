@@ -69,7 +69,7 @@
 - Başka kullanıcılar daha önce aynı e posta adresini kullanmış olabilir.
 
 
-**Takvim:** 08.12.2026 Başlangıç-11.12.2026 Bitiş
+**Takvim:** 08.12.2026 Başlangıç-14.12.2026 Bitiş
 
 
 
