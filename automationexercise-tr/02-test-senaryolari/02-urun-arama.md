@@ -31,7 +31,7 @@
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>"KAYIT-001'de oluşturulan hesap mevcut, kullanıcı giriş yapmamış. |
 |      **Adımlar**           | 1. "https://automationexercise.com/" sitesini açın.<br>2. Üst menüden "Signup/Login" a tıklayın.<br>3. "Login to your account" formunu sisteme kayıtlı kullanıcı bilgilerinizle doldurun.<br>4. "Login" butonuna tıklayın.<br>5. Açılan ana sayfanızda üst menüden "Products"a tıklayın.<br>6. Arama tutucusuna sitede olan bir ürün adı yazın.<br>7. Arama butonuna tıklayın.|
-|      **Test Verisi**       | Kullanıcı e-postası: adminuser@wxwxw.com<br>Kullanıcı şifresi: [KAYIT-001'de belirlenen test şifresi]<br>Arama kelimesi: Lace Top For Women |
+|      **Test Verisi**       | Kullanıcı e-postası: adminuser@wxwxw.com<br>Kullanıcı şifresi: LQOsF.8692<br>Arama kelimesi: Lace Top For Women |
 |      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Lace Top For Women" ürünü listelenir.|
 |      **Gerçekleşen Sonuç** |  |
 |      **Durum**             |  |
