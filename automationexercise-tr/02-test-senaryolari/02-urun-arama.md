@@ -54,8 +54,8 @@
 |         Alan               |                     Değer                           |
 |----------------------------|-----------------------------------------------------|
 |      **Ön Koşul**          | Site erişilebilir.<br>Kullanıcı giriş yapmamış.|
-|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfadaki üst menüden "Products"a tıklayın.<br>3. Arama tutucusuna "Frozen Tops For Kids" ürününü tamamen büyük harfle yazın.<br>4. Arama butonuna tıklayın.|
-|      **Test Verisi**       | Aratılacak Kelime: FROZEN TOPS FOR KIDS
+|      **Adımlar**           | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfadaki üst menüden "Products"a tıklayın.<br>3. Arama tutucusuna "Frozen Tops For Kids" ürününü küçük&büyük harfle yazın.<br>4. Arama butonuna tıklayın.|
+|      **Test Verisi**       | Aratılacak Kelime: FroZEN Tops FOR kids |
 |      **Beklenen Sonuç**    | Arama sonuçları sayfasında "Frozen Tops For Kids" ürünü listelenir.|
 |      **Gerçekleşen Sonuç** |  |
 |      **Durum**             |  |
