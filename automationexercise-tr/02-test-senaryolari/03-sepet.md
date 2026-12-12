@@ -21,7 +21,7 @@
 |--------------------------|------------------------|
 |     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı girişi yapmış. |
 |     **Adımlar**          |1. "https://automationexercise.com/"  sitesine gidin.<br>2. SEPET-001'in adımlarını tekrarlayın.<br>3. Gelen "Your product has been added to cart." mesajında "View cart" butonuna tıklayın.<br>4. Sepetteyken "Proceed To Checkout" butonuna tıklayın.<br>5. Açılan "Checkout" mesajında "Login" butonuna tıklayın.<br>6. "Login to your account" formunu doldurun.<br>7. Geçerli kullanıcı bilgilerini girin.<br>8. "Login" butonuna tıklayın.<br>9. Açılan ana sayfanızda üst menüden "cart" butonuna tıklayın.<br>10. "Proceed To Checkout" butonuna tıklayın.<br>11. Açılan "Checkout" sayfasında, sayfanın en altına gelip "Place Order" butonuna tıklayın, siparişiniz onaylanmış olacak ve ödeme bilgileri sayfasına yönlendirecek burada bırakın.   |
-|     **Test Verisi**      | Kullanıcı e-postası:adminuser@wxwxw.com<br> Kullanıcı şifresi: LQOsF.8692                       |
+|     **Test Verisi**      | Kullanıcı e-postası: randomuser@111.com<br> Kullanıcı şifresi: random123           |
 |     **Beklenen Sonuç**   | Sepet başarıyla onaylanır.                       |
 |     **Gerçekleşen Sonuç**|                        |
 |     **Durum**            |                        |
