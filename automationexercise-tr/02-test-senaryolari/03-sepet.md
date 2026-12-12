@@ -29,7 +29,7 @@
 
 |         Öge              |       Değer            |
 |--------------------------|------------------------|
-|     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış.<br>Sepette Blue Top ürünü 3 adet var (Hazırlık: ürün sayfasında miktarı 3 yapıp "Add to cart"a tıklayın.). |
+|     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış.<br>Sepette Blue Top ürünü 3 adet var (Hazırlık: ürün sayfasında miktarı 3 yapıp "Add to cart"a tıklayın). |
 |     **Adımlar**          |1. "https://automationexercise.com/" sitesine gidin.<br>2. Üst menüden "Cart"a tıklayın.<br>3. Sepet tablosundaki ürün adını, birim fiyatı, miktarı ve toplam tutarı kontrol edin.   |
 |     **Test Verisi**      |  Ürün: Blue Top<br>Birim fiyat: Rs. 500<br>Miktar: 3          |
 |     **Beklenen Sonuç**   | Sepette Blue Top görünür, birim fiyat Rs. 500, miktat 3, toplam Rs. 1500'dir (500 x 3). |
@@ -149,7 +149,7 @@
 |         Öge              |       Değer            |
 |--------------------------|------------------------|
 |     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış.<br>Sepet boş. |
-|     **Adımlar**          | 1. "https://automationexercise.com/" sitesine gidin.<br>1. Ana sayfada Blue Top için "View Product"a tıklayın.<br>3. "Quantity" kutusundaki değeri silin, yerine 0 yazın.<br>4. "Add to cart"a tıklayın.>br>5. Üst menüden "Cart"a tıklayın.       |
+|     **Adımlar**          | 1. "https://automationexercise.com/" sitesine gidin.<br>1. Ana sayfada Blue Top için "View Product"a tıklayın.<br>3. "Quantity" kutusundaki değeri silin, yerine 0 yazın.<br>4. "Add to cart"a tıklayın.<br>5. Üst menüden "Cart"a tıklayın.       |
 |     **Test Verisi**      |  Miktar: 0 (sıfır)                      |
 |     **Beklenen Sonuç**   |  Ürün 0 (sıfır) adetle sepete eklenmez (uyarı verilir ya da adet en az 1 olur).<br>Sepette adedi 0 (sıfır) olarak görünecek bir ürün satırı oluşmaz.                      |
 |     **Gerçekleşen Sonuç**|                        |
