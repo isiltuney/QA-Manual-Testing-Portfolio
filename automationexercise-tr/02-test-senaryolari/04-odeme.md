@@ -5,6 +5,7 @@
 **Tarayıcı:** Chrome 158.0.8127.108, Firefox 161.0.1<br>
 **İşletim sistemi:** Windows 11 26H2
 
+
 ## ODEME-001: Kullanıcı hesabındayken ödeme yapma
 
 |           Öge            |          Değer          |
@@ -20,16 +21,22 @@
 
 |           Öge            |          Değer          |
 |--------------------------|-------------------------|
-|     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmış<br>Sepette 1 adet "Blue Top ürünü" var."Proceed To Checkout" butonuna tıklanmış ve ödeme sayfasına gidilmiş. |
-|     **Adımlar**          | 1.Ödeme sayfasındayken "Name on Card", "card Number", "CVC", "Expiration" tutucularının hepsini boş bırakıp, "Pay and Confirm Order" butonuna tıklayın.
+|     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmış<br>Sepette 1 adet "Blue Top ürünü" var. Kullanıcı ödeme sayfasına ulaşmış. |
+|     **Adımlar**          | 1. Ödeme sayfasını açın.<br>2. "Name on Card", "Card Number", "CVC", "Expiraiton" alanlarının tamamını boş bırakın.<br>3. "Pay and Confirm Order" butonuna tıklayın.|
 |     **Test Verisi**      | - |
-|     **Beklenen Sonuç**   | Doldurulmayan her alan için "Lütfen bu alanı doldurun" mesajı verir. |
+|     **Beklenen Sonuç**   | Ödeme işlemi gerçekleştirmemeli. Zorunlu alanların dolurulması gerektiği kullanıcıya bildirilmelidir. |
 |     **Gerçekleşen Sonuç**|          |
 |     **Durum**            |          |
 
-## ODEME-003: Kullanıcı giriş yapmamışken ödeme yapma
+## ODEME-003: Kullanıcı hesabına giriş  yapmadan ödeme yapmaya çalışma
 
-## ODEME-004: Kullanıcı girişi yapmadan ödeme formunda kart bilgilerini boş bırakma 
+|           Öge            |          Değer          |
+|--------------------------|-------------------------|
+|     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış<br>Sepette 1 adet "Blue Top ürünü" var. |
+|     **Adımlar**          | 1. Ana sayfanın üst menüsünden "Cart" butonuna tıklayın.<br>2. Açılan sepet sayfasında "Proceed To Checkout" butonuna tıklayın.<br>3. Açılan sayfada kullanıcıdan giriş yapması ve kayıt olması istenirse bölümü kontrol edin.<br>4. Kullanıcı hesabına giriş yapmadan checkout işlemine devam etmeyi deneyin.| 
+|     **Test Verisi**      | - |
+|     **Beklenen Sonuç**   | Kullanıcı ödeme sayfasına yönlendirilmemeli.Register /Login sayfasına yönlendirilmeli ve giriş yapmadan ödeme işlemini gerçekleştirememlidir. |
+|     **Gerçekleşen Sonuç**|          |
+|     **Durum**            |          |
 
-## ODEME-005: Kullanıcı giriş yapmışken ödeme formunda kart bilgileri tutucularının testi
 
