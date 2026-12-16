@@ -1,4 +1,4 @@
-## Test Senaryoları : Ödeme
+# Test Senaryoları : Ödeme
 
 **Site:** https://automationexercise.com (test pratiği için hazırlanmış demo site)<br>
 **Tarih:** 2026-12-16<br>
