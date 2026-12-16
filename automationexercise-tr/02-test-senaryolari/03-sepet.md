@@ -40,7 +40,7 @@
 <br>                                          <br>
 
 
-## SEPET-03: Boş sepeti menüden ziyaret etme
+## SEPET-003: Boş sepeti menüden ziyaret etme
 
 |         Öge              |       Değer            |
 |--------------------------|------------------------|
