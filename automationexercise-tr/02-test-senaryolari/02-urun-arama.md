@@ -1,7 +1,7 @@
 # Test Senaryoları: Ürün Arama
 
 **Site:** https://automationexercise.com (test pratiği için hazırlanmış demo site)<br>
-**Tarih:** 2026-12-05<br>
+**Tarih:** 2026-12-12<br>
 **Tarayıcı:** Chrome 158.0.8127.108, FireFox 161.0.1<br>
 **İşletim sistemi:** Windows 11 26H2
 
