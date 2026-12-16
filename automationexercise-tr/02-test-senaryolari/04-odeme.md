@@ -1,7 +1,7 @@
 ## Test Senaryoları : Ödeme
 
 **Site:** https://automationexercise.com (test pratiği için hazırlanmış demo site)<br>
-**Tarih:** 2026-16-05<br>
+**Tarih:** 2026-16-12<br>
 **Tarayıcı:** Chrome 158.0.8127.108, Firefox 161.0.1<br>
 **İşletim sistemi:** Windows 11 26H2
 
