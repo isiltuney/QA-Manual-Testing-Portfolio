@@ -33,7 +33,7 @@
 - **Öncelik (Priority):** Orta
 
 ## Ekler (Attachments)
-- `screenshots/bug-002-1-miktar-0-eklendi.png`: Ürün sayfasında Quantity 0 iken çıkan "Added!" penceresi
+<img width="823" height="505,5" alt="image" src="https://github.com/user-attachments/assets/3b19fbdf-f286-4477-bbd2-f7756c41ff1b" />
 - `screenshots/bug-002-2-sepet-0-adet.png`: Sepet sayfasında Blue Top, Quantity 0, Total Rs. 0
 
 
