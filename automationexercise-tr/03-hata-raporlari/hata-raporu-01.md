@@ -4,7 +4,7 @@
 
 ## Ortam Bilgileri (Environment)
 - **Cihaz / İşletim Sistemi:** Lenovo LOQ, Windows 11 26H2, 1920x1080
-- **Tarayıcı / Uygulama Sürümü:** Brave 1.100.62 [bunu doğrula, aşağıdaki nota bak]
+- **Tarayıcı / Uygulama Sürümü:** Brave 1.101.67(64 bit)
 - **Test Ortamı:** Herkese açık demo site (https://automationexercise.com)
 - **Test tarihi:** 19/12/2026
 
@@ -15,7 +15,7 @@
 ## Tekrarlama Adımları (Steps to Reproduce)
 1. Tarayıcıda https://automationexercise.com adresi açılır.
 2. Üst menüden "Signup / Login"e tıklanır.
-3. "New User Signup!" bölümüne bir ad ve daha önce kullanılmamış bir e-posta (`testuserr11@example.com`) girilip "Signup"a tıklanır.
+3. "New User Signup!" bölümüne bir ad ve daha önce kullanılmamış bir e-posta (`randomtest2@example.com`) girilip "Signup"a tıklanır.
 4. "Enter Account Information" ve "Address Information" formları doldurulur.
 5. "Mobile Number" alanına harf yazılır (`xyzwh`).
 6. "Create Account"a tıklanır.
@@ -28,8 +28,11 @@ Herhangi bir uyarı görünmedi. Hesap oluşturuldu ve "ACCOUNT CREATED!" sayfas
 
 ## Önem ve Öncelik (Severity / Priority)
 - **Önem (Severity):** Minor, veri doğrulama eksikliği. Uygulama çökmüyor, ana akış çalışıyor, ama geçersiz veri kaydediliyor.
-- **Öncelik (Priority):** Orta (önerilen), geçersiz telefon bilgisi sipariş ve iletişim süreçlerini ileride etkileyebilir.
+- **Öncelik (Priority):** Orta, geçersiz telefon bilgisi sipariş ve iletişim süreçlerini ileride etkileyebilir.
 
 ## Ekler (Attachments)
-- `screenshots/bug-001-1-form.png`: "Mobile Number" alanına harflerin yazılı olduğu form
-- `screenshots/bug-001-2-hesap-olusturuldu.png`: "ACCOUNT CREATED!" sayfası
+ <img width="460,5" height="467,5" alt="kayıtform_mobilenumber" src="https://github.com/user-attachments/assets/c4d52b4e-89c6-4b16-bc6f-9e8c0abc36b3" /><br>
+
+<img width="775" height="503,5" alt="kayıt_account_create" src="https://github.com/user-attachments/assets/169781fa-e23f-405e-bd83-8aefe61184cf" />
+
+
