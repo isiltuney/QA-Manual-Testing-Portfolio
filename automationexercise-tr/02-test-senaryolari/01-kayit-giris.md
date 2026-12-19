@@ -14,7 +14,7 @@
 | **Test verisi** | Ad: test_user11<br>E-posta:testuserr11@example.com<br>Şifre:Tester.2345<br>Doğum tarihi:11(gün)/12(ay)/2000(yıl)<br>Adres bilgileri:<br>First name: Test<br>Last name:User<br>Company:Techie<br>Adress: Northern Unknow Street <br>Adress 2: Unit 13 <br>Country: Australia <br> State: Queensland <br>City: Brisbane <br>Zipcode: 4000 <br>Mobile Number: 4444 444 444 <br> |
 | **Beklenen sonuç** |3. adımdan sonra "Enter Account Information" formu açılır.<br>6. adımdan sonra "Account Created!" mesajı görünür.<br>7. adımdan sonra ana sayfa açılır ve üst menüde kullanıcının giriş yapmış olduğu görünür. |
 | **Gerçek sonuç** | Kullanıcı giriş yapmış bir şekilde ana sayfasına yönlendirildi.<br>     <br><img width="438" height="500" alt="image" src="https://github.com/user-attachments/assets/b61d7fa3-3935-4ef8-9d8a-862974d66b47" />|
-| **Durum** | Geçti(Pass) |
+| **Durum** | Başarılı |
 
 ### KAYIT-002: Daha önce kayıtlı bir e-postayla kayıt olmayı deneme
 
@@ -26,7 +26,7 @@
 | **Test verisi** | Kullanıcı adı: renovation KAYTI-001 'deki e-posta. |
 | **Beklenen sonuç** | "Enter Account Information" formuna geçilmez.<br>E-postanın zaten kayıtlı olduğunu belirten bir hata mesajı görünür (mesajın metnini gerçek sonuca yazın). |
 | **Gerçek sonuç** | Email Address already exist!<br>     <br><img width="456" height="427,5" alt="image" src="https://github.com/user-attachments/assets/8613c6e2-17e7-4c87-8a75-4bc0381b489f" />|
-| **Durum** | Geçti(Pass) |
+| **Durum** | Başarılı |
 
 ### KAYIT-003: Zorunlu alan boş bırakılarak hesap oluşturmayı deneme
 
@@ -38,7 +38,7 @@
 | **Test verisi** | Veri 1: Şifre boş, diğer alanlar dolu<br>Veri 2: Ad (First name) boş, diğer alanlar dolu<br>Veri 3: Address boş, diğer alanlar dolu<br>Veri 4: Mobile Number boş, diğer alanlar dolu<br>E-postalar: testuserr111@example.com, testuserr112@example.com,...|
 | **Beklenen sonuç** | Her veri için hesap oluşturulmaz.<br>Kullanıcıya boş bırakılan alanı gösteren bir uyarı görünür. |
 | **Gerçek sonuç** | 1. Veri için : Password satırı uyarısı: "Lütfen bu alanı doldurun."<br>    <br><img width="451" height="498,5" alt="image" src="https://github.com/user-attachments/assets/2c8551b8-0990-42da-9324-7cdf46ddf329" /><br>     <br>2.Veri için : First name * satırı uyarısı: "Lütfen bu alanı doldurun."<br>      <br><img width="453" height="498,5" alt="image" src="https://github.com/user-attachments/assets/a6b165b0-ad4f-40ce-b817-dcd1d4038f8a" /><br>    <br>3. Veri için : Adress* satırı uyarısı: "Lütfen bu alanı doldurun."<br>    <br><img width="453,5" height="496" alt="image" src="https://github.com/user-attachments/assets/c873db9d-1fc2-4a1c-9721-ae55c25dd013" /><br>   <br>4. Veri için : Mobile Number* satırı uyarısı: "Lütfen bu alanı doldurun."<br>   <br><img width="458,5" height="500,5" alt="image" src="https://github.com/user-attachments/assets/594615af-ef6a-40a5-93cc-38f8cd689dac" />|
-| **Durum** | Geçti(Pass) |
+| **Durum** | Başarılı |
 
 
 ### KAYIT-004: Geçersiz biçimde e-postayla kaydı başlatmayı deneme
@@ -51,7 +51,7 @@
 | **Test verisi** | Ad: test_user11<br>E-posta: testuserr11.example.com |
 | **Beklenen sonuç** | "Enter Account Information" formuna geçilmez.<br>E-posta biçiminin geçersiz olduğunu belirten bir uyarı görünür. |
 | **Gerçek sonuç** | Lütfen e-posta adresine bir "@" işareti ekleyin. "testuserr11.example.com" adresinde "@" eksik.<br>   <br><img width="453,5" height="490" alt="image" src="https://github.com/user-attachments/assets/3cd62919-e90e-426c-b12b-5e59d99a70b8" />|
-| **Durum** | Geçti(Pass) |
+| **Durum** | Başarılı |
 
 ### KAYIT-005: Telefon alanına harf girmeyi deneme
 
@@ -63,7 +63,7 @@
 | **Test verisi** |Kullanıcı adı ve Formların verisini siz belirleyin (e-posta ve telefon numarası hariç).<br> E-posta: testuserr11@example.com<br>Mobile Number: xyzwh |
 | **Beklenen sonuç** | Telefon alanı harf girişini kabul etmez ya da hesap oluşturulmaz ve bir uyarı görünür. |
 | **Gerçek sonuç** |Hesabı oluşturdu.<br> <img width="453,5" height="491" alt="image" src="https://github.com/user-attachments/assets/b4d1c80d-9bc5-4d55-88bb-8fd2fa1ad51b" />|
-| **Durum** | Başarısız(Fail) |
+| **Durum** | Başarısız |
 
 
 
@@ -76,8 +76,8 @@
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "Login to your account" bölümüne e-posta ve şifreyi girin.<br>4. "Login"e tıklayın. |
 | **Test verisi** | E-posta: testuserr11@example.com<br>Şifre: [KAYIT-001'de belirlenen test şifresi] |
 | **Beklenen sonuç** | Ana sayfa açılır.<br>Üst menüde kullanıcının giriş yapmış olduğu görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | Kullanıcı ana sayfasına yönlendirildi.<br>     <br><img width="463,5" height="497,5" alt="image" src="https://github.com/user-attachments/assets/f48588e5-6954-45a5-8656-f3ece13eb43f" />|
+| **Durum** | Başarılı |
 
 ### GIRIS-002: Hatalı şifreyle giriş yapmayı deneme
 
@@ -88,8 +88,8 @@
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "Login to your account" bölümüne doğru e-postayı ve yanlış şifreyi girin.<br>4. "Login"e tıklayın. |
 | **Test verisi** | E-posta:testuserr11@example.com <br>Şifre: yanliss_sifre_789 |
 | **Beklenen sonuç** | Giriş yapılmaz.<br>Bilgilerin hatalı olduğunu belirten bir mesaj görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | Your email or password is incorrect!<br>   <br><img width="462,5" height="497,5" alt="image" src="https://github.com/user-attachments/assets/348d3f9b-73d1-4bd8-b9d2-426cd8fa7ba4" />|
+| **Durum** | Başarılı |
 
 ### GIRIS-003: Kayıtlı olmayan e-postayla giriş yapmayı deneme
 
@@ -100,8 +100,8 @@
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "Login to your account" bölümüne kayıtlı olmayan bir e-posta ve herhangi bir şifre girin.<br>4. "Login"e tıklayın. |
 | **Test verisi** | E-posta: kayitsiz.test1@example.com<br>Şifre: herhangi bir şifre |
 | **Beklenen sonuç** | Giriş yapılmaz.<br>GIRIS-002'deki ile aynı türde, hesabın var olup olmadığını açık etmeyen genel bir hata mesajı görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | Your email or password is incorrect!<br>     <br><img width="466" height="498,5" alt="image" src="https://github.com/user-attachments/assets/23d1b887-406a-4e56-990e-9f16fd3c48c4" />|
+| **Durum** | Başarılı  |
 
 ### GIRIS-004: Boş alanlarla giriş yapmayı deneme
 
@@ -112,8 +112,8 @@
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "Login to your account" bölümüne test verisindeki değerleri girin.<br>4. "Login"e tıklayın.<br>5. Her veri satırı için 3-4. adımları tekrarlayın. |
 | **Test verisi** | Veri 1: E-posta boş, şifre dolu<br>Veri 2: E-posta dolu, şifre boş<br>Veri 3: E-posta ve şifre boş(Dolu alanlar KAYIT-001 deki bilgilerle doldurulacak) |
 | **Beklenen sonuç** | Her veri için giriş yapılmaz.<br>Boş alanı gösteren bir uyarı görünür (tarayıcı ya da site uyarısı, hangisi olduğunu gerçek sonuca yazın). |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | 1. Veri için: Email Address satırı uyarısı: "Lütfen bu alanı doldurun."<br>  <br><img width="463,5" height="493,5" alt="image" src="https://github.com/user-attachments/assets/35e0e84c-a975-41ba-bc4c-d22cd10647aa" /><br>2. Veri için: Password satırı uyarısı: "Lütfen bu alanı doldurun."<br>   <br><img width="465" height="498" alt="image" src="https://github.com/user-attachments/assets/cdcebb2c-9cb3-430c-8cf0-3571f7e6e891" /><br>3. Veri için :<br> <img width="461" height="461" alt="image" src="https://github.com/user-attachments/assets/6cd0c294-7bb6-4a36-a008-94a38d29f9ca" />|
+| **Durum** | Başarılı |
 
 ### GIRIS-005: Geçersiz biçimde e-postayla giriş yapmayı deneme
 
@@ -122,10 +122,10 @@
 | **Öncelik** | Orta |
 | **Ön koşul** | Site erişilebilir.<br>Kullanıcı giriş yapmamış. |
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "Login to your account" bölümüne `@` işareti olmayan bir e-posta ve herhangi bir şifre girin.<br>4. "Login"e tıklayın. |
-| **Test verisi** | E-posta: isil.test.example.com<br>Şifre: herhangi-bir-sifre |
+| **Test verisi** | E-posta: random0.example.com<br>Şifre: herhangi-bir-sifre |
 | **Beklenen sonuç** | Giriş yapılmaz.<br>E-posta biçiminin geçersiz olduğunu belirten bir uyarı görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | Lütfen e-posta adresinde bir "@" işareti ekleyin."random0.example.com" adresinde "@" eksik.<br>    <br><img width="463" height="505" alt="image" src="https://github.com/user-attachments/assets/bae067b0-9c33-4e6d-aead-9e378ded978d" />|
+| **Durum** | Başarılı |
 
 ### GIRIS-006: Çıkış yapma
 
@@ -136,10 +136,6 @@
 | **Adımlar** | 1. Üst menüden "Logout"a tıklayın. |
 | **Test verisi** | - |
 | **Beklenen sonuç** | Kullanıcı giriş sayfasına yönlendirilir.<br>Üst menüde "Signup / Login" yeniden görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
-
-
-
-
+| **Gerçek sonuç** | https://github.com/user-attachments/assets/496e3201-4fd8-4300-ab19-819bd8b8b7d6 |
+| **Durum** | Başarılı |
 
