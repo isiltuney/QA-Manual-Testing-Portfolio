@@ -60,7 +60,7 @@
 | **Öncelik** | Orta |
 | **Ön koşul** | Site erişilebilir.<br>Kullanılacak e-posta adresi sitede daha önce kayıt edilmemiş. |
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne yeni ad ve yeni bir e-posta girin, "Signup"a tıklayın.<br>4. Formları doldurun, "Mobile Number" alanına harf yazın.<br>5. "Create Account"a tıklayın. |
-| **Test verisi** |Kullanıcı adı ve Formların verisini siz belirleyin (e-posta ve telefon numarası hariç).<br> E-posta: testuserr11@example.com<br>Mobile Number: xyzwh |
+| **Test verisi** |Kullanıcı adı ve Formların verisini siz belirleyin (e-posta ve telefon numarası hariç).<br> E-posta: randomtest2@example.com<br>Mobile Number: xyzwh |
 | **Beklenen sonuç** | Telefon alanı harf girişini kabul etmez ya da hesap oluşturulmaz ve bir uyarı görünür. |
 | **Gerçek sonuç** |Hesabı oluşturdu.<br> <img width="453,5" height="491" alt="image" src="https://github.com/user-attachments/assets/b4d1c80d-9bc5-4d55-88bb-8fd2fa1ad51b" />|
 | **Durum** | Başarısız |
