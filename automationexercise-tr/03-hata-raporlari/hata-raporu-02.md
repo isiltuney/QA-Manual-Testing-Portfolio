@@ -33,7 +33,7 @@
 - **Öncelik (Priority):** Orta
 
 ## Ekler (Attachments)
-<img width="823" height="505,5" alt="image" src="https://github.com/user-attachments/assets/3b19fbdf-f286-4477-bbd2-f7756c41ff1b" />
-- `screenshots/bug-002-2-sepet-0-adet.png`: Sepet sayfasında Blue Top, Quantity 0, Total Rs. 0
+<img width="823" height="505,5" alt="image" src="https://github.com/user-attachments/assets/3b19fbdf-f286-4477-bbd2-f7756c41ff1b" /><br>
+<img width="828,5" height="508,5" alt="image" src="https://github.com/user-attachments/assets/74b49e3c-1009-4282-8c18-9f75d34325e3" />
 
 
