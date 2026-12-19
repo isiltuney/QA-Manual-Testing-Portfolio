@@ -13,8 +13,8 @@
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklatın.<br>3. "New User Signup!" bölümüne ad ve e-posta girin,"Signup" a tıklayın.<br>4. "Enter Account Information" formunda unvan seçin, şifre ve doğum tarihini girin.<br> 5. "Address Information" formunu doldurun.<br>6. "Create Account"a tıklatın.<br>7. "Continue"ya tıklatın.  |
 | **Test verisi** | Ad: test_user11<br>E-posta:testuserr11@example.com<br>Şifre:Tester.2345<br>Doğum tarihi:11(gün)/12(ay)/2000(yıl)<br>Adres bilgileri:<br>First name: Test<br>Last name:User<br>Company:Techie<br>Adress: Northern Unknow Street <br>Adress 2: Unit 13 <br>Country: Australia <br> State: Queensland <br>City: Brisbane <br>Zipcode: 4000 <br>Mobile Number: 4444 444 444 <br> |
 | **Beklenen sonuç** |3. adımdan sonra "Enter Account Information" formu açılır.<br>6. adımdan sonra "Account Created!" mesajı görünür.<br>7. adımdan sonra ana sayfa açılır ve üst menüde kullanıcının giriş yapmış olduğu görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | Kullanıcı giriş yapmış bir şekilde ana sayfasına yönlendirildi.<br>     <br><img width="438" height="500" alt="image" src="https://github.com/user-attachments/assets/b61d7fa3-3935-4ef8-9d8a-862974d66b47" />|
+| **Durum** | Geçti(Pass) |
 
 ### KAYIT-002: Daha önce kayıtlı bir e-postayla kayıt olmayı deneme
 
@@ -23,10 +23,10 @@
 | **Öncelik** | Yüksek |
 | **Ön koşul** | Site erişilebilir.<br>KAYIT-001'de oluşturulan hesap mevcut. |
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne ad ve KAYIT-001'de kullanılan e-postayı girin.<br>4. "Signup"a tıklayın. |
-| **Test verisi** | KAYTI-001 'deki kullanıcı adı ve e-posta. |
+| **Test verisi** | Kullanıcı adı: renovation KAYTI-001 'deki e-posta. |
 | **Beklenen sonuç** | "Enter Account Information" formuna geçilmez.<br>E-postanın zaten kayıtlı olduğunu belirten bir hata mesajı görünür (mesajın metnini gerçek sonuca yazın). |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | Email Address already exist!<br>     <br><img width="456" height="427,5" alt="image" src="https://github.com/user-attachments/assets/8613c6e2-17e7-4c87-8a75-4bc0381b489f" />|
+| **Durum** | Geçti(Pass) |
 
 ### KAYIT-003: Zorunlu alan boş bırakılarak hesap oluşturmayı deneme
 
@@ -34,12 +34,11 @@
 |------|-------|
 | **Öncelik** | Yüksek |
 | **Ön koşul** | Site erişilebilir.<br>Kullanılacak e-posta adresi sitede daha önce kayıt edilmemiş. |
-| **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne ad ve yeni bir e-posta girin, "Signup"a tıklayın.<br>4. "Enter Account Information" ve "Address Information" formlarını, test verisindeki alanı boş bırakarak doldurun.<br>5. "Create Account"a tıklayın.<br>6. Her veri satırı için yeni bir e-postayla 1-5. adımları tekrarlayın. |
-| **Test verisi** | Veri 1: Şifre boş, diğer alanlar dolu<br>Veri 2: Ad (First name) boş, diğer alanlar dolu<br>Veri 3: Address boş, diğer alanlar dolu<br>Veri 4: Mobile Number boş, diğer alanlar dolu<br>(Formda zorunlu olmayan bir alan çıkarsa o veriyi listeden çıkarın.)<br>E-postalar: testuserr11@example.com
-, testuserr112@example.com, ... |
+| **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne yeni bir ad ve yeni bir e-posta girin, "Signup"a tıklayın.<br>4. "Enter Account Information" ve "Address Information" formlarını, test verisindeki alanı boş bırakarak doldurun.<br>5. "Create Account"a tıklayın.<br>6. Her veri satırı için yeni bir e-postayla 1-5. adımları tekrarlayın. |
+| **Test verisi** | Veri 1: Şifre boş, diğer alanlar dolu<br>Veri 2: Ad (First name) boş, diğer alanlar dolu<br>Veri 3: Address boş, diğer alanlar dolu<br>Veri 4: Mobile Number boş, diğer alanlar dolu<br>E-postalar: testuserr111@example.com, testuserr112@example.com,...|
 | **Beklenen sonuç** | Her veri için hesap oluşturulmaz.<br>Kullanıcıya boş bırakılan alanı gösteren bir uyarı görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** | 1. Veri için : Password satırı uyarısı: "Lütfen bu alanı doldurun."<br>    <br><img width="451" height="498,5" alt="image" src="https://github.com/user-attachments/assets/2c8551b8-0990-42da-9324-7cdf46ddf329" /><br>     <br>2.Veri için : First name * satırı uyarısı: "Lütfen bu alanı doldurun."<br>      <br><img width="453" height="498,5" alt="image" src="https://github.com/user-attachments/assets/a6b165b0-ad4f-40ce-b817-dcd1d4038f8a" /><br>    <br>3. Veri için : Adress* satırı uyarısı: "Lütfen bu alanı doldurun."<br>    <br><img width="453,5" height="496" alt="image" src="https://github.com/user-attachments/assets/c873db9d-1fc2-4a1c-9721-ae55c25dd013" /><br>   <br>4. Veri için : Mobile Number* satırı uyarısı: "Lütfen bu alanı doldurun."<br>   <br><img width="458,5" height="500,5" alt="image" src="https://github.com/user-attachments/assets/594615af-ef6a-40a5-93cc-38f8cd689dac" />|
+| **Durum** | Geçti(Pass) |
 
 
 ### KAYIT-004: Geçersiz biçimde e-postayla kaydı başlatmayı deneme
@@ -50,9 +49,9 @@
 | **Ön koşul** | Site erişilebilir. |
 | **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne ad ve `@` işareti olmayan bir e-posta girin.<br>4. "Signup"a tıklayın. |
 | **Test verisi** | Ad: test_user11<br>E-posta: testuserr11.example.com |
-| **Beklenen sonuç** | "Enter Account Information" formuna geçilmez.<br>E-posta biçiminin geçersiz olduğunu belirten bir uyarı görünür (tarayıcı ya da site uyarısı, hangisi olduğunu gerçek sonuca yazın). |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Beklenen sonuç** | "Enter Account Information" formuna geçilmez.<br>E-posta biçiminin geçersiz olduğunu belirten bir uyarı görünür. |
+| **Gerçek sonuç** | Lütfen e-posta adresine bir "@" işareti ekleyin. "testuserr11.example.com" adresinde "@" eksik.<br>   <br><img width="453,5" height="490" alt="image" src="https://github.com/user-attachments/assets/3cd62919-e90e-426c-b12b-5e59d99a70b8" />|
+| **Durum** | Geçti(Pass) |
 
 ### KAYIT-005: Telefon alanına harf girmeyi deneme
 
@@ -60,11 +59,11 @@
 |------|-------|
 | **Öncelik** | Orta |
 | **Ön koşul** | Site erişilebilir.<br>Kullanılacak e-posta adresi sitede daha önce kayıt edilmemiş. |
-| **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne ad ve yeni bir e-posta girin, "Signup"a tıklayın.<br>4. Formları doldurun, "Mobile Number" alanına harf yazın.<br>5. "Create Account"a tıklayın. |
-| **Test verisi** | E-posta: testuserr11@example.com<br>Mobile Number: xyzwh |
+| **Adımlar** | 1. Tarayıcıda https://automationexercise.com adresini açın.<br>2. Üst menüden "Signup / Login"e tıklayın.<br>3. "New User Signup!" bölümüne yeni ad ve yeni bir e-posta girin, "Signup"a tıklayın.<br>4. Formları doldurun, "Mobile Number" alanına harf yazın.<br>5. "Create Account"a tıklayın. |
+| **Test verisi** |Kullanıcı adı ve Formların verisini siz belirleyin (e-posta ve telefon numarası hariç).<br> E-posta: testuserr11@example.com<br>Mobile Number: xyzwh |
 | **Beklenen sonuç** | Telefon alanı harf girişini kabul etmez ya da hesap oluşturulmaz ve bir uyarı görünür. |
-| **Gerçek sonuç** | |
-| **Durum** | |
+| **Gerçek sonuç** |Hesabı oluşturdu.<br> <img width="453,5" height="491" alt="image" src="https://github.com/user-attachments/assets/b4d1c80d-9bc5-4d55-88bb-8fd2fa1ad51b" />|
+| **Durum** | Başarısız(Fail) |
 
 
 
@@ -139,6 +138,7 @@
 | **Beklenen sonuç** | Kullanıcı giriş sayfasına yönlendirilir.<br>Üst menüde "Signup / Login" yeniden görünür. |
 | **Gerçek sonuç** | |
 | **Durum** | |
+
 
 
 
