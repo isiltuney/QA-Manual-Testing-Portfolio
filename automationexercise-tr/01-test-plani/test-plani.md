@@ -40,8 +40,8 @@
   
   | Derece | Anlamı |
   | ------ | ------- |
-  | Blocker | Temel akış tamamen çalışmıyor, test devam ediyor|
-  | Critical | Ana işlev bozukluk, yan yol yok |
+  | Blocker | Temel akış tamamen çalışmıyor, test devam edemiyor|
+  | Critical | Ana işlev bozuk, yan yol yok |
   | Major | İşlev kısmen bozuk, yan yol var |
   | Minor | Küçük işlev veya içerik hatası |
   | Trivial | Görsel veya yazım hatası |
