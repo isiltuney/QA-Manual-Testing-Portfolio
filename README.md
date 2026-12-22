@@ -5,6 +5,6 @@ Manual test documentation (test plans, test cases and bug reports) written for p
 | Folder | Site | Language |
 |--------|------|----------|
 | `automationexercise-tr/` | [AutomationExercise](https://automationexercise.com) | Turkish |
-| `toolshop-en/` | [Practice Software Testing (Toolshop)](https://practicesoftwaretesting.com) | English |
 
-Both sites are public practice applications built for testers.
+
+The site is a public practice application built for testers.
