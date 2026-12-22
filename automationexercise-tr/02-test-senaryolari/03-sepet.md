@@ -32,7 +32,7 @@
 |     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış.<br>Sepette Blue Top ürünü 3 adet var (Hazırlık: ürün sayfasında miktarı 3 yapıp "Add to cart"a tıklayın). |
 |     **Adımlar**          |1. "https://automationexercise.com/" sitesine gidin.<br>2. Üst menüden "Cart"a tıklayın.<br>3. Sepet tablosundaki ürün adını, birim fiyatı, miktarı ve toplam tutarı kontrol edin.   |
 |     **Test Verisi**      |  Ürün: Blue Top<br>Birim fiyat: Rs. 500<br>Miktar: 3          |
-|     **Beklenen Sonuç**   | Sepette Blue Top görünür, birim fiyat Rs. 500, miktat 3, toplam Rs. 1500'dir (500 x 3). |
+|     **Beklenen Sonuç**   | Sepette Blue Top görünür, birim fiyat Rs. 500, miktar 3, toplam Rs. 1500'dür (500 x 3). |
 |     **Gerçekleşen Sonuç**| <img width="830,5" height="506" alt="image" src="https://github.com/user-attachments/assets/2572d14e-d37a-4da6-b87f-aa80380b4df9" />|
 |     **Durum**            |  Başarılı |
 
@@ -93,7 +93,7 @@
 |     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış.<br>Sepet boş. |
 |     **Adımlar**          | 1. "https://automationexercise.com/" sitesine gidin.<br>2."Add to cart"a tıklayın, açılan pencerede "Continue Shopping"e tıklayın.<br>2. Aynı ürün için tekrar "Add to cart"a tıklayın.<br>3. "View Cart"a tıklayın. |
 |     **Test Verisi**      |  Ürün: Blue Top, 2 kez eklenir.  |
-|     **Beklenen Sonuç**   | Sepettek Blue Top tek satırda görünür ve miktar 2'dir (ya da toplam 2 adet olacak şekilde gösterilir).<br>Toplam tutar Rs. 1000'dir.                       |
+|     **Beklenen Sonuç**   | Sepetteki Blue Top tek satırda görünür ve miktar 2'dir (ya da toplam 2 adet olacak şekilde gösterilir).<br>Toplam tutar Rs. 1000'dir.                       |
 |     **Gerçekleşen Sonuç**| <img width="461" height="480,5" alt="image" src="https://github.com/user-attachments/assets/485dff77-5313-45c1-8b8f-0d196d283e31" />|
 |     **Durum**            | Başarılı |
 
@@ -108,7 +108,7 @@
 |     **Ön Koşul**         | Site erişilebilir.<br>Kullanıcı giriş yapmamış.<br>Sepet boş. |
 |     **Adımlar**          | 1. "https://automationexercise.com/" sitesine gidin.<br>2. Ana sayfada Blue Top için "Add to cart"a, sonra "Continue Shopping"e tıklayın.<br>3.Sleeveless Dress için "Add to cart" a tıklayın.<br>4. "View Cart" a tıklayın.<br>5. Her satırın tutarını ve genel toplamı kontrol edin. |
 |     **Test Verisi**      | Blue Top (Rs. 500, 1 adet), Sleeveless Dress (Rs. 1000, 1 adet)  |
-|     **Beklenen Sonuç**   | Sepette iki ürün ayrı satırlarda görünür.<br>Her satırın tutarı doğrudur.<br>Genel toplam Rs. 1500' dür.  |
+|     **Beklenen Sonuç**   | Sepette iki ürün ayrı satırlarda görünür.<br>Her satırın tutarı doğrudur.<br>Genel toplam Rs. 1500'dür.  |
 |     **Gerçekleşen Sonuç**| <img width="828,5" height="507,5" alt="image" src="https://github.com/user-attachments/assets/07bf04c7-c19b-42a8-b449-143e12fd129c" />|
 |     **Durum**            | Başarılı |
 
